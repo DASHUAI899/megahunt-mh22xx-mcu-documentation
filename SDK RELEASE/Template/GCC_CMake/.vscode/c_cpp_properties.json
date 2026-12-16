@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "name": "MH22xx_GCC",
+            "includePath": [
+                "${workspaceFolder}/../inc",
+                "${workspaceFolder}/../../BSP",
+                "${workspaceFolder}/../../Libraries/CMSIS/Include",
+                "${workspaceFolder}/../../Libraries/Device/MH22xx/Include",
+                "${workspaceFolder}/../../Libraries/MH22xxLib/inc"
+            ],
+            "defines": [
+                "MH22XX_USE_STDPERIPH",
+                "ARM_MATH_CM3"
+            ],
+            "compilerPath": "arm-none-eabi-gcc",
+            "cStandard": "gnu11",
+            "intelliSenseMode": "gcc-arm"
+        }
+    ],
+    "version": 4
+}
