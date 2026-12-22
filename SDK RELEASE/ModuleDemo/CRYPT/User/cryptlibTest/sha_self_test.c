@@ -69,3 +69,4 @@ void SHA_Test()
     SHA_Update_Test();
     SHA_Func_Test();
 }
+
